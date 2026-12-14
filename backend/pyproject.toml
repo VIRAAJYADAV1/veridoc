@@ -1,0 +1,10 @@
+[project]
+name = "rulechange-backend"
+version = "0.2.0"
+description = "RuleChange AI Document Intelligence & Change Impact Management Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
